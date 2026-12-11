@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prueba de despliegue - HCI</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header>
+    <h1>Plataforma de reservas (prueba)</h1>
+    <nav aria-label="Principal">
+      <a href="#segmento1">Segmento 1</a>
+      <a href="#segmento2">Segmento 2</a>
+      <a href="#segmento3">Segmento 3</a>
+      <a href="./segmento2.html">Página extra</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="segmento1">
+      <h2>Segmento 1: reservar rápido</h2>
+      <form id="form1" novalidate>
+        <label for="correo">Correo</label>
+        <input id="correo" type="email" required aria-describedby="correo-error">
+        <p id="correo-error" class="error"></p>
+        <button type="submit">Confirmar reserva</button>
+        <p id="estado" role="status"></p>
+      </form>
+    </section>
+
+    <section id="segmento2">
+      <h2>Segmento 2: explorar opciones</h2>
+      <img src="./assets/logo.svg" alt="Logo de la plataforma" width="80" height="80">
+      <div class="grid">
+        <article><h3>Opción A</h3><p>Descripción breve.</p></article>
+        <article><h3>Opción B</h3><p>Descripción breve.</p></article>
+      </div>
+    </section>
+
+    <section id="segmento3">
+      <h2>Segmento 3: elegir horario</h2>
+      <fieldset>
+        <legend>Horarios disponibles</legend>
+        <label><input type="radio" name="hora" value="11"> 11:00</label>
+        <label><input type="radio" name="hora" value="15"> 15:00</label>
+      </fieldset>
+      <button type="button" id="btn-hora">Ver mi selección</button>
+      <p id="resumen" role="status"></p>
+    </section>
+  </main>
+
+  <footer><p>Si ves esta página con estilos y logo en tu URL de github.io, el despliegue funcionó.</p></footer>
+
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
